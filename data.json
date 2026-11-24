@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-09T12:46:38-07:00",
+  "lastUpdated": "2026-11-24T11:39:46-08:00",
   "recruiter": {
     "name": "Bharathi Rajasekar",
     "title": "Senior Talent Partner, Engineering · Amazon",
@@ -102,22 +102,6 @@
   ],
   "roles": [
     {
-      "title": "Software Development Engineer II, Amazon Fulfillment Technologies (AFT) - Workforce Optimization",
-      "level": "L5",
-      "location": "Toronto, ON, Canada",
-      "team": "AFT — Workforce Optimization",
-      "pitch": "Build systems that optimize how Amazon's fulfillment workforce operates at massive scale.",
-      "url": "https://www.amazon.jobs/en/jobs/10525910/software-development-engineer-ii-amazon-fulfillment-technologies-aft-workforce-optimization"
-    },
-    {
-      "title": "Software Development Engineer - Supply Chain Optimization Tech, Inbound Systems",
-      "level": "L5",
-      "location": "Toronto, ON, Canada",
-      "team": "Supply Chain Optimization Tech — Inbound Systems",
-      "pitch": "Build the inbound systems that keep Amazon's supply chain running at scale.",
-      "url": "https://www.amazon.jobs/en/jobs/10482781/software-development-engineer-supply-chain-optimization-tech-inbound-systems"
-    },
-    {
       "title": "Software Development Engineer, Amazon Fulfillment Technologies (AFT) - Outbound/Flow",
       "level": "L5",
       "location": "Toronto, ON, Canada",
@@ -134,52 +118,12 @@
       "url": "https://www.amazon.jobs/en/jobs/10590074/software-development-engineer-amazon-fulfillment-technologies-aft-outbound-flow-aft-outbound-execution-teams"
     },
     {
-      "title": "Software Dev Engineer, Cross Border Deals and Promotions tech",
-      "level": "L5",
-      "location": "Vancouver, BC, Canada",
-      "team": "Cross Border Deals & Promotions Tech",
-      "pitch": "Build solutions that reach millions of international customers in their local language, currency, and payments.",
-      "url": "https://www.amazon.jobs/en/jobs/10580300/software-dev-engineer-cross-border-deals-and-promotions-tech"
-    },
-    {
-      "title": "Software Dev Engineer, Pricing Shared Platform",
-      "level": "L5",
-      "location": "Vancouver, BC, Canada",
-      "team": "Pricing Shared Platform",
-      "pitch": "Build the shared platform powering Amazon's pricing systems at scale.",
-      "url": "https://www.amazon.jobs/en/jobs/10588630/software-dev-engineer-pricing-shared-platform"
-    },
-    {
       "title": "Software Development Engineer, Region Flexibility Engineering",
       "level": "L5",
       "location": "Vancouver, BC, Canada",
       "team": "Region Flexibility Engineering",
       "pitch": "Engineer the systems that give Amazon regional flexibility across its global infrastructure.",
       "url": "https://www.amazon.jobs/en/jobs/10589233/software-development-engineer-region-flexibility-engineering"
-    },
-    {
-      "title": "Software Development Engineer, Ordering",
-      "level": "L5",
-      "location": "Vancouver, BC, Canada",
-      "team": "Ordering",
-      "pitch": "Own services at the heart of Amazon's ordering experience for millions of customers.",
-      "url": "https://www.amazon.jobs/en/jobs/10583608/software-development-engineer-ordering"
-    },
-    {
-      "title": "Software Development Engineer, Navigator",
-      "level": "L5",
-      "location": "Vancouver, BC, Canada",
-      "team": "Navigator",
-      "pitch": "Build the Navigator systems that steer Amazon's engineering decisions and tooling.",
-      "url": "https://www.amazon.jobs/en/jobs/10584150/software-development-engineer-navigator"
-    },
-    {
-      "title": "Software Development Engineer, Agent Labs",
-      "level": "L5",
-      "location": "Vancouver, BC, Canada",
-      "team": "Agent Labs",
-      "pitch": "Build next-generation agentic AI systems in Amazon's Agent Labs.",
-      "url": "https://www.amazon.jobs/en/jobs/10593550"
     },
     {
       "title": "Software Development Engineer, Edgelink ML, Amazon Traffic Engineering",
@@ -190,6 +134,46 @@
       "url": "https://www.amazon.jobs/en/jobs/10598912/software-development-engineer-edgelink-ml-amazon-traffic-engineering"
     },
     {
+      "title": "Software Development Engineer II, Intelligent Cloud Hosting (ICON)",
+      "level": "L5",
+      "location": "Vancouver, BC, Canada",
+      "team": "Intelligent Cloud Hosting (ICON)",
+      "pitch": "Design and build intelligent cloud hosting systems that scale across Amazon's infrastructure.",
+      "url": "https://www.amazon.jobs/en/jobs/10598837/software-development-engineer-ii-intelligent-cloud-hosting-icon"
+    },
+    {
+      "title": "Software Development Engineer, Middle Mile Transportation - Relay Yard Automation",
+      "level": "L5",
+      "location": "Vancouver, BC, Canada",
+      "team": "Middle Mile Transportation — Relay Yard Automation",
+      "pitch": "Build automation for Amazon's middle-mile transportation and relay yard operations.",
+      "url": "https://www.amazon.jobs/en/jobs/10603343/software-development-engineer-middle-mile-transportation-middle-mile-transportation-relay-yard-automation"
+    },
+    {
+      "title": "Software Development Engineer, Ordering",
+      "level": "L5",
+      "location": "Vancouver, BC, Canada",
+      "team": "Ordering",
+      "pitch": "Own services at the heart of Amazon's ordering experience for millions of customers.",
+      "url": "https://www.amazon.jobs/en/jobs/10579332/software-development-engineer-ordering"
+    },
+    {
+      "title": "Software Development Engineer, Navigator",
+      "level": "L5",
+      "location": "Vancouver, BC, Canada",
+      "team": "Navigator",
+      "pitch": "Build the Navigator systems that steer Amazon's engineering decisions and tooling.",
+      "url": "https://www.amazon.jobs/en/jobs/10584150/software-development-engineer-navigator"
+    },
+    {
+      "title": "Software Development Engineer II, Intelligent Cloud Hosting (ICON)",
+      "level": "L5",
+      "location": "Vancouver, BC, Canada",
+      "team": "Intelligent Cloud Hosting (ICON)",
+      "pitch": "Design and build intelligent cloud hosting systems that scale across Amazon's infrastructure.",
+      "url": "https://www.amazon.jobs/en/jobs/10598838/software-development-engineer-ii-intelligent-cloud-hosting-icon"
+    },
+    {
       "title": "Software Development Engineer III, Intelligent Cloud Hosting (ICON)",
       "level": "L6",
       "location": "Vancouver, BC, Canada",
@@ -198,12 +182,12 @@
       "url": "https://www.amazon.jobs/en/jobs/10598836/software-development-engineer-iii-intelligent-cloud-hosting-icon"
     },
     {
-      "title": "Software Development Engineer II, Intelligent Cloud Hosting (ICON)",
-      "level": "L5",
+      "title": "Software Development Engineer III, Agentic Client Experience (ACE) - Builder Foundations",
+      "level": "L6",
       "location": "Vancouver, BC, Canada",
-      "team": "Intelligent Cloud Hosting (ICON)",
-      "pitch": "Design and build intelligent cloud hosting systems that scale across Amazon's infrastructure.",
-      "url": "https://www.amazon.jobs/en/jobs/10598837/software-development-engineer-ii-intelligent-cloud-hosting-icon"
+      "team": "Agentic Client Experience (ACE) — Builder Foundations",
+      "pitch": "Own architecture of AI-powered, agentic developer tooling across Java, Python, TypeScript — RAG, MCP, AWS Lambda/DynamoDB/CDK.",
+      "url": "https://www.amazon.jobs/en/jobs/10509601/software-development-engineer-iii-agentic-client-experience-ace-builder-foundations"
     }
   ]
 }
