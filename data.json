@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-11-24T11:39:46-08:00",
+  "lastUpdated": "2026-12-08T09:54:14-08:00",
   "recruiter": {
     "name": "Bharathi Rajasekar",
     "title": "Senior Talent Partner, Engineering · Amazon",
     "location": "Maple Ridge, BC, Canada · Open to Remote",
-    "tagline": "Senior Technical Recruiter with 14+ years closing world-class engineering talent — now hiring SDEs at Amazon (Vancouver & Toronto).",
+    "tagline": "Senior Technical Recruiter with 14+ years closing world-class engineering talent — now hiring SDEs, Data Engineers & BIEs at Amazon (Vancouver & Toronto).",
     "bio": "I'm a Senior Technical Recruiter with 14+ years of full-cycle technical recruiting experience and a proven track record of attracting and closing world-class engineering talent. I operate as a trusted talent partner to hiring managers — driving full-cycle recruiting, crafting thoughtful hiring strategies, and relentlessly pursuing top-tier engineers. I combine deep sourcing expertise, including advanced research techniques and automation, with exceptional organizational skills to manage dozens of open roles while never dropping the ball. I also manage contractors at Amazon — coaching and mentoring them to do their best work. Lately I've been building AI into my recruiting workflows to surface better talent faster and operate with greater precision and velocity.",
     "linkedin": "https://www.linkedin.com/in/bharathi-rajasekar-98473224/",
     "email": "bharathirajasekar@gmail.com",
@@ -102,28 +102,12 @@
   ],
   "roles": [
     {
-      "title": "Software Development Engineer, Amazon Fulfillment Technologies (AFT) - Outbound/Flow",
-      "level": "L5",
-      "location": "Toronto, ON, Canada",
-      "team": "AFT — Outbound Execution",
-      "pitch": "Build the outbound flow and execution systems powering Amazon's fulfillment network.",
-      "url": "https://www.amazon.jobs/en/jobs/10584379/software-development-engineer-amazon-fulfillment-technologies-aft-outbound-flow-aft-outbound-execution-teams"
-    },
-    {
-      "title": "Software Development Engineer, Amazon Fulfillment Technologies (AFT) - Outbound/Flow",
-      "level": "L5",
-      "location": "Toronto, ON, Canada",
-      "team": "AFT — Outbound Execution",
-      "pitch": "Build the outbound flow and execution systems powering Amazon's fulfillment network.",
-      "url": "https://www.amazon.jobs/en/jobs/10590074/software-development-engineer-amazon-fulfillment-technologies-aft-outbound-flow-aft-outbound-execution-teams"
-    },
-    {
-      "title": "Software Development Engineer, Region Flexibility Engineering",
-      "level": "L5",
+      "title": "Data Engineer, Amazon Traffic Engineering",
+      "level": "L4",
       "location": "Vancouver, BC, Canada",
-      "team": "Region Flexibility Engineering",
-      "pitch": "Engineer the systems that give Amazon regional flexibility across its global infrastructure.",
-      "url": "https://www.amazon.jobs/en/jobs/10589233/software-development-engineer-region-flexibility-engineering"
+      "team": "Amazon Traffic Engineering",
+      "pitch": "Build real-time data pipelines powering ML-based bot detection — Python, Spark, EMR, Airflow, Glue, Redshift.",
+      "url": "https://www.amazon.jobs/en/jobs/10573527/data-engineer-amazon-traffic-engineering"
     },
     {
       "title": "Software Development Engineer, Edgelink ML, Amazon Traffic Engineering",
@@ -134,44 +118,44 @@
       "url": "https://www.amazon.jobs/en/jobs/10598912/software-development-engineer-edgelink-ml-amazon-traffic-engineering"
     },
     {
-      "title": "Software Development Engineer II, Intelligent Cloud Hosting (ICON)",
-      "level": "L5",
+      "title": "Data Engineer, Amazon Prime",
+      "level": "L4",
       "location": "Vancouver, BC, Canada",
-      "team": "Intelligent Cloud Hosting (ICON)",
-      "pitch": "Design and build intelligent cloud hosting systems that scale across Amazon's infrastructure.",
-      "url": "https://www.amazon.jobs/en/jobs/10598837/software-development-engineer-ii-intelligent-cloud-hosting-icon"
+      "team": "Amazon Prime",
+      "pitch": "Build the data pipelines and models behind Amazon Prime's customer insights.",
+      "url": "https://www.amazon.jobs/en/jobs/10584677/data-engineer-amazon-prime"
     },
     {
-      "title": "Software Development Engineer, Middle Mile Transportation - Relay Yard Automation",
+      "title": "Data Engineer II, WW Promotions and Events Data and Insights",
       "level": "L5",
       "location": "Vancouver, BC, Canada",
-      "team": "Middle Mile Transportation — Relay Yard Automation",
-      "pitch": "Build automation for Amazon's middle-mile transportation and relay yard operations.",
-      "url": "https://www.amazon.jobs/en/jobs/10603343/software-development-engineer-middle-mile-transportation-middle-mile-transportation-relay-yard-automation"
+      "team": "WW Promotions & Events — Data & Insights",
+      "pitch": "Build scalable data infrastructure behind Amazon's worldwide promotions and events.",
+      "url": "https://www.amazon.jobs/en/jobs/10609333/data-engineer-ii-ww-promotions-and-events-data-and-insights"
     },
     {
-      "title": "Software Development Engineer, Ordering",
-      "level": "L5",
+      "title": "Data Engineer III, WW Promotions and Events Data and Insights",
+      "level": "L6",
       "location": "Vancouver, BC, Canada",
-      "team": "Ordering",
-      "pitch": "Own services at the heart of Amazon's ordering experience for millions of customers.",
-      "url": "https://www.amazon.jobs/en/jobs/10579332/software-development-engineer-ordering"
+      "team": "WW Promotions & Events — Data & Insights",
+      "pitch": "Lead the data architecture powering Amazon's worldwide promotions and events.",
+      "url": "https://www.amazon.jobs/en/jobs/10615973/data-engineer-iii-ww-promotions-and-events-data-and-insights"
     },
     {
-      "title": "Software Development Engineer, Navigator",
-      "level": "L5",
+      "title": "Senior Business Intelligence Engineer, WW Promotions and Events Data and Insights",
+      "level": "L6",
       "location": "Vancouver, BC, Canada",
-      "team": "Navigator",
-      "pitch": "Build the Navigator systems that steer Amazon's engineering decisions and tooling.",
-      "url": "https://www.amazon.jobs/en/jobs/10584150/software-development-engineer-navigator"
+      "team": "WW Promotions & Events — Data & Insights",
+      "pitch": "Lead analytics and insights that shape Amazon's worldwide promotions and events strategy.",
+      "url": "https://www.amazon.jobs/en/jobs/10620602/senior-business-intelligence-engineer-ww-promotions-and-events-data-and-insights-ww-promotions-and-events-data-and-insights"
     },
     {
-      "title": "Software Development Engineer II, Intelligent Cloud Hosting (ICON)",
-      "level": "L5",
+      "title": "Business Intelligence Engineer III, Talent Acquisition Analytics",
+      "level": "L6",
       "location": "Vancouver, BC, Canada",
-      "team": "Intelligent Cloud Hosting (ICON)",
-      "pitch": "Design and build intelligent cloud hosting systems that scale across Amazon's infrastructure.",
-      "url": "https://www.amazon.jobs/en/jobs/10598838/software-development-engineer-ii-intelligent-cloud-hosting-icon"
+      "team": "Talent Acquisition Analytics",
+      "pitch": "Lead the analytics that power data-driven hiring decisions across Amazon.",
+      "url": "https://www.amazon.jobs/en/jobs/10557002/business-intelligence-engineer-iii-talent-acquisition-analytics"
     },
     {
       "title": "Software Development Engineer III, Intelligent Cloud Hosting (ICON)",
@@ -182,12 +166,76 @@
       "url": "https://www.amazon.jobs/en/jobs/10598836/software-development-engineer-iii-intelligent-cloud-hosting-icon"
     },
     {
+      "title": "Software Development Engineer II, Intelligent Cloud Hosting (ICON)",
+      "level": "L5",
+      "location": "Vancouver, BC, Canada",
+      "team": "Intelligent Cloud Hosting (ICON)",
+      "pitch": "Design and build intelligent cloud hosting systems that scale across Amazon's infrastructure.",
+      "url": "https://www.amazon.jobs/en/jobs/10621607/software-development-engineer-ii-intelligent-cloud-hosting-icon"
+    },
+    {
+      "title": "Software Development Engineer II, Intelligent Cloud Hosting (ICON)",
+      "level": "L5",
+      "location": "Vancouver, BC, Canada",
+      "team": "Intelligent Cloud Hosting (ICON)",
+      "pitch": "Design and build intelligent cloud hosting systems that scale across Amazon's infrastructure.",
+      "url": "https://www.amazon.jobs/en/jobs/10621608/software-development-engineer-ii-intelligent-cloud-hosting-icon"
+    },
+    {
+      "title": "Software Development Engineer, Region Flexibility Engineering",
+      "level": "L5",
+      "location": "Vancouver, BC, Canada",
+      "team": "Region Flexibility Engineering",
+      "pitch": "Engineer the systems that give Amazon regional flexibility across its global infrastructure.",
+      "url": "https://www.amazon.jobs/en/jobs/10589233/software-development-engineer-region-flexibility-engineering"
+    },
+    {
+      "title": "Software Development Engineer, Navigator",
+      "level": "L5",
+      "location": "Vancouver, BC, Canada",
+      "team": "Navigator",
+      "pitch": "Build the Navigator systems that steer Amazon's engineering decisions and tooling.",
+      "url": "https://www.amazon.jobs/en/jobs/10584150/software-development-engineer-navigator"
+    },
+    {
       "title": "Software Development Engineer III, Agentic Client Experience (ACE) - Builder Foundations",
       "level": "L6",
       "location": "Vancouver, BC, Canada",
       "team": "Agentic Client Experience (ACE) — Builder Foundations",
       "pitch": "Own architecture of AI-powered, agentic developer tooling across Java, Python, TypeScript — RAG, MCP, AWS Lambda/DynamoDB/CDK.",
       "url": "https://www.amazon.jobs/en/jobs/10509601/software-development-engineer-iii-agentic-client-experience-ace-builder-foundations"
+    },
+    {
+      "title": "Software Dev Engineer II, Goodreads",
+      "level": "L5",
+      "location": "Toronto, ON, Canada",
+      "team": "Goodreads",
+      "pitch": "Build features for Goodreads, the world's largest community of readers.",
+      "url": "https://www.amazon.jobs/en/jobs/10572536/software-dev-engineer-ii-goodreads"
+    },
+    {
+      "title": "Software Development Engineer, Amazon Fulfillment Technologies (AFT) - Outbound/Flow",
+      "level": "L5",
+      "location": "Toronto, ON, Canada",
+      "team": "AFT — Outbound Execution",
+      "pitch": "Build the outbound flow and execution systems powering Amazon's fulfillment network.",
+      "url": "https://www.amazon.jobs/en/jobs/10590074/software-development-engineer-amazon-fulfillment-technologies-aft-outbound-flow-aft-outbound-execution-teams"
+    },
+    {
+      "title": "Software Development Engineer, Amazon Fulfillment Technologies (AFT) - Outbound/Flow",
+      "level": "L5",
+      "location": "Toronto, ON, Canada",
+      "team": "AFT — Outbound Execution",
+      "pitch": "Build the outbound flow and execution systems powering Amazon's fulfillment network.",
+      "url": "https://www.amazon.jobs/en/jobs/10584379/software-development-engineer-amazon-fulfillment-technologies-aft-outbound-flow-aft-outbound-execution-teams"
+    },
+    {
+      "title": "Software Development Engineer - Supply Chain Optimization Tech, Inbound Systems",
+      "level": "L5",
+      "location": "Toronto, ON, Canada",
+      "team": "Supply Chain Optimization Tech — Inbound Systems",
+      "pitch": "Build the inbound systems that keep Amazon's supply chain running at scale.",
+      "url": "https://www.amazon.jobs/en/jobs/10482782/software-development-engineer-supply-chain-optimization-tech-inbound-systems"
     }
   ]
 }
